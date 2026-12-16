@@ -16,12 +16,13 @@ authors = [
 ]
 classifiers = [
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.15",
 ]
 license = "Apache-2.0"
 # scikit-build-core expects dependencies here rather than in a requirements.txt file
-requires-python = ">=3.11"
+requires-python = ">=3.15"
 dependencies = [
-    "numpy>=1.26",
+    "numpy>=2.5.5",
     "protobuf>=6.31.1",
     "ml_dtypes>=0.5.4",
 ]
@@ -31,7 +32,7 @@ reference = ["Pillow>=12.2.0"]
 
 [project.urls]
 Homepage = "https://onnx.ai/"
-Repository = "https://github.com/onnx/onnx"
+Repository = "https://github.com/DarbotLM/ponnx"
 
 [project.scripts]
 backend-test-tools = "onnx.backend.test.cmd_tools:main"
@@ -45,7 +46,7 @@ cmake.version = ">=3.26"
 cmake.build-type = "Release"
 wheel.packages = ["onnx"]
 wheel.exclude = ["**.proto3", "**.md", "**/CMakeLists.txt"]
-wheel.py-api = "cp312"
+wheel.py-api = ""
 sdist.include = [
     "LICENSE",
     "README.md",

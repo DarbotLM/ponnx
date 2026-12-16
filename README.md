@@ -4,6 +4,16 @@ Copyright (c) ONNX Project Contributors
 SPDX-License-Identifier: Apache-2.0
 -->
 
+## DarbotLM PONNX
+
+Use this fork for DarbotLM Python ONNX development. The package and import name remain
+`onnx`. The fork builds a CPython-specific wheel for Python 3.15 or newer with
+NumPy 2.5.5 or newer. The release badges below refer to upstream ONNX.
+
+Use [FONNX](https://github.com/DarbotLM/fonnx) for native F# execution and
+[PowerTorch](https://github.com/DarbotLM/PowerTorch) for PowerShell automation
+across the two projects.
+
 <p align="center"><img width="40%" src="https://github.com/onnx/onnx/raw/main/docs/onnx-horizontal-color.png" /></p>
 
 [![PyPI - Version](https://img.shields.io/pypi/v/onnx.svg)](https://pypi.org/project/onnx)
