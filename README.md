@@ -8,7 +8,8 @@ SPDX-License-Identifier: Apache-2.0
 
 Use this fork for DarbotLM Python ONNX development. The package and import name remain
 `onnx`. The fork builds a CPython-specific wheel for Python 3.15 or newer with
-NumPy 2.5.5 or newer. The release badges below refer to upstream ONNX.
+NumPy 2.5.5 or newer. The [Python runtime SDK](python-sdk/) keeps its existing `fonnx` import and CLI.
+The release badges below refer to upstream ONNX.
 
 Use [FONNX](https://github.com/DarbotLM/fonnx) for native F# execution and
 [PowerTorch](https://github.com/DarbotLM/PowerTorch) for PowerShell automation
